@@ -31,23 +31,69 @@ I'm passionate about Machine Learning and Artificial Intelligence. I enjoy build
 ## 📌 Featured Projects
 
 ### 🏠 House Price Prediction
-End-to-end Machine Learning system for predicting house prices using **Scikit-learn, FastAPI, React, and TypeScript**.
 
-🔗 Repository: https://github.com/ibrahimsherif-eng/house-price-prediction
+An end-to-end Machine Learning web application for predicting house prices using **Scikit-learn, FastAPI, React, and TypeScript**. The project features a trained regression model, REST API, and an interactive frontend.
+
+**Tech Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,typescript,vite,git,github,vscode" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=scikitlearn,pandas,numpy,jupyter" />
+</p>
+
+<a href="https://github.com/ibrahimsherif-eng/house-price-prediction">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+---
+
+### 🛒 Supermarket Management System
+
+A modern role-based desktop application built with **PySide6** and **SQLite**, featuring a complete POS system, inventory management, customer storefront, analytics dashboard, and custom data structure implementations.
+
+**Tech Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sqlite,qt,git,github,vscode" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib" />
+</p>
+
+<a href="https://github.com/ibrahimsherif-eng/supermarket-management-system">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 ---
 
 ### 🚔 San Francisco Crime Classification
-Large-scale crime classification pipeline using **Scikit-learn, PCA, TensorFlow, and Optuna**.
 
-🔗 Repository: https://github.com/ibrahimsherif-eng/san-francisco-crime-classification
+A large-scale Machine Learning pipeline for crime classification using **PCA**, **Optuna**, and multiple classification models, supported by extensive exploratory data analysis and performance evaluation.
+
+**Tech Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,git,github,vscode" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=scikitlearn,pandas,numpy,matplotlib,jupyter,optuna" />
+</p>
+
+<a href="https://github.com/ibrahimsherif-eng/san-francisco-crime-classification">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 ---
 
 ### 🧠 AI Search Algorithm Racing Visualizer
-Interactive PyQt5 desktop application for visualizing and comparing classical AI search algorithms.
 
-🔗 Repository: https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer
+An interactive desktop application for visualizing and comparing classical AI search algorithms, including **BFS, DFS, UCS, Greedy Best-First Search, A\*, Hill Climbing, Beam Search, and IDA\*** through real-time graphical animations.
+
+**Tech Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,qt,git,github,vscode" />
+</p>
+
+<a href="https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 ---
 
