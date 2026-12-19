@@ -1,77 +1,103 @@
-![Ibrahim Sherif · AI engineering, machine learning, computer vision and language](docs/assets/cover.svg)
-
 # Ibrahim Sherif
 
-I’m an **AI engineering student and developer** building applications that connect machine learning to decisions people can inspect. I work across the stack, from cleaning a dataset and checking a baseline to designing the API and the screen where someone sees the result.
+**AI engineering student · AI and software development**
 
-[Featured work](#featured-work) · [Technical background](#technical-background) · [Public activity](#public-activity) · [LinkedIn](https://www.linkedin.com/in/ibrahim-sherif-eng/)
+I build applications that turn model outputs into something people can use and question. My work spans computer vision, Arabic and English language processing, and software engineering, from preparing data and evaluating models to building APIs and interactive interfaces.
 
-## About me
+<a id="featured-work"></a>
 
-I like problems where the interface can teach you something about the algorithm. In my search visualizer, I can watch two strategies find the same route while exploring different parts of a maze. In KEMET, a visitor can ask a follow-up question in Arabic or English, and the guide has to keep track of which object they mean.
-
-My [machine learning notebooks](https://github.com/ibrahimsherif-eng/ML-Study) are where I work through the mathematics behind those systems. I’ve written gradient descent and backpropagation in NumPy, then compared implementations with scikit-learn. One result that stayed with me was a churn classifier that scored 85.55% accuracy while missing more than half of the customers who left. That’s why I look at the errors behind a score.
-
-## Featured work
-
-[![KEMET · Arabic and English AI museum guide](docs/assets/project-9.svg)](https://github.com/ibrahimsherif-eng/KEMET)
+## Featured projects
 
 ### [KEMET — AI-powered museum guide](https://github.com/ibrahimsherif-eng/KEMET)
 
-How can a visitor explore an object when they don’t know its name? KEMET brings together three ways into a collection — a photograph, a question and a browsable gallery.
+A museum visitor may have a photograph but no name for the object. I built KEMET to let visitors explore Egyptian heritage through a gallery, a photo or a spoken question in Arabic or English.
 
-| Engineering problem | My approach |
+[![KEMET’s photo identification dialog in the public source edition](docs/assets/kemet-identify.png)](https://github.com/ibrahimsherif-eng/KEMET#interface-tour)
+
+*The upload screen in the public build. The collection, detector weights and 3D avatar are supplied separately.*
+
+I connected CPU-based YOLO detection to a FastAPI service that distinguishes detections from visual references. The language pipeline keeps the selected object in context, ranks passages with TF-IDF or optional embeddings, and can pass retrieved evidence to Gemini. Speech input, synthesized replies and a shared action schema connect the guide to a React Three Fiber scene.
+
+**Python · OpenCV · FastAPI · React · TypeScript · Three.js**
+
+[Architecture](https://github.com/ibrahimsherif-eng/KEMET#architecture) · [Detection results and limitations](https://github.com/ibrahimsherif-eng/KEMET#detector-evaluation)
+
+### [Building Crack Classification — ANN](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN)
+
+Our academic team compared a feedforward network, a row-sequence LSTM, a CNN trained from scratch and a pretrained ResNet18. We wanted to know how often each model detected a crack, especially when most images showed no damage.
+
+[![Shared test results comparing accuracy and cracked recall for all four networks](docs/assets/crack-results.svg)](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN#four-model-comparison)
+
+*On 14,414 test images, ResNet18 achieved the highest accuracy and cracked recall. The gap between the two bars shows why we reported both measures.*
+
+**My contribution** was preprocessing, Incremental PCA, training the FFNN and evaluating the models. I reduced each grayscale image from 16,384 values to 64 components. My network detected 3,041 of 4,273 cracks, with **71.17% cracked recall** and **88.10% accuracy** in the shared comparison.
+
+**PyTorch · torchvision · scikit-learn · NumPy**
+
+[My FFNN implementation and error analysis](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN/blob/main/docs/FFNN.md)
+
+### [House Price Prediction](https://github.com/ibrahimsherif-eng/house-price-prediction)
+
+Property listings mix price units, area descriptions and categorical values. I built a regression workflow that cleans these fields, compares three estimators and serves a fitted preprocessing pipeline behind a validated API. The React client collects the same eleven inputs the pipeline expects.
+
+<details>
+<summary>View the random forest’s held-out predictions</summary>
+
+![Actual versus predicted prices in lakhs for the random forest](docs/assets/house-holdout.png)
+
+*Each point is a test listing. The random forest recorded R² of 0.8958. Some higher-priced properties fall well below the diagonal, where the estimate is lower than the observed price.*
+
+</details>
+
+**pandas · scikit-learn · FastAPI · React · TypeScript**
+
+[Model comparison](https://github.com/ibrahimsherif-eng/house-price-prediction#model-comparison)
+
+### [AI Search Racing Visualizer](https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer)
+
+Two algorithms can reach the same goal after exploring very different parts of a maze. I built a desktop tool that exposes search events through Python generators and animates them side by side. The tree and sliding-puzzle views let students investigate how the choice of state representation changes the search.
+
+<details>
+<summary>See a maze race in the desktop application</summary>
+
+![Two side-by-side maze searches showing different explored regions](docs/assets/search-race.jpg)
+
+*The boards share the same layout. Compare the visited region with the final path.*
+
+</details>
+
+**Python · PyQt5 · Graph search**
+
+[How the comparison works](https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer#what-the-race-measures)
+
+## About me
+
+I study artificial intelligence through implementation. In my [machine learning notebooks](https://github.com/ibrahimsherif-eng/ML-Study), I wrote gradient descent and backpropagation in NumPy and compared my results with scikit-learn. Moving from those exercises to PyTorch taught me to track what changes between experiments, from the training split and feature extraction to checkpoint selection.
+
+I’m particularly interested in what happens after a model makes a prediction. In KEMET, a visual match can help select a record, but historical claims need their own evidence. In crack classification, inspecting missed detections changed how I interpreted accuracy. Both projects shaped how I design software, including what an API returns, which errors it exposes and how the interface communicates uncertainty.
+
+## Technical skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-B73A20?logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+
+| Area | What I use it for |
 | --- | --- |
-| A photo may resemble more than one object | Keep YOLO detections separate from visual reference matches and show the evidence behind each candidate. |
-| Follow-up questions often omit the object’s name | Retain the selected record, prioritize exact mentions and rank additional context with TF-IDF or optional embeddings. |
-| An answer needs a traceable basis | Connect bilingual facts to registered sources, with local responses and optional Gemini retrieval-augmented generation. |
-| Speech and graphics need to agree | Use a shared action schema between FastAPI and the React Three Fiber interface. |
-
-[Interface tour](https://github.com/ibrahimsherif-eng/KEMET#interface-tour) · [Detector evaluation](https://github.com/ibrahimsherif-eng/KEMET#detector-evaluation) · [Run the source edition](https://github.com/ibrahimsherif-eng/KEMET#first-run)
-
-The public checkout starts with an empty gallery. It excludes historical content, photographs, model weights and the avatar.
-
-[![Building crack classification · Four neural network architectures](docs/assets/building-cracks.svg)](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN)
-
-### [Building Crack Classification](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN)
-
-In this collaborative academic project, we compared an FFNN, a row-sequence LSTM, a CNN trained from scratch and a pretrained ResNet18. **My contributions were data preprocessing, Incremental PCA, the feedforward network and model evaluation.**
-
-I reduced each 128 × 128 grayscale image from 16,384 pixel values to 64 components and trained a three-hidden-layer PyTorch classifier. In the shared comparison, the FFNN achieved **88.10% accuracy** and detected **71.17% of cracks**. ResNet18 led the team comparison. I documented how many cracks each model missed and why that matters alongside overall accuracy.
-
-[FFNN architecture and training](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN/blob/main/docs/FFNN.md) · [Four-model results](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN#four-model-comparison)
-
-### More projects
-
-| Applied machine learning | Algorithms and desktop software |
-| --- | --- |
-| [![House prices · supervised regression](docs/assets/project-3.svg)](https://github.com/ibrahimsherif-eng/house-price-prediction) **[House Price Prediction](https://github.com/ibrahimsherif-eng/house-price-prediction)** · A React form sends property details to FastAPI. I compared three regressors and carried the preprocessing pipeline into inference so column names and categories stay consistent. | [![Search racing · interactive graph search](docs/assets/project-0.svg)](https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer) **[AI Search Racing](https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer)** · A PyQt5 visualizer for comparing search strategies. Python generators expose visits and frontier changes as a maze or tree is explored. |
-| [![Incident analysis · feature comparison](docs/assets/project-7.svg)](https://github.com/ibrahimsherif-eng/san-francisco-crime-classification) **[San Francisco Crime Classification](https://github.com/ibrahimsherif-eng/san-francisco-crime-classification)** · I tested the effect of PCA on four classifiers and examined class imbalance using confusion matrices. | [![Supermarket POS · inventory and checkout](docs/assets/project-8.svg)](https://github.com/ibrahimsherif-eng/supermarket-management-system) **[Supermarket Management](https://github.com/ibrahimsherif-eng/supermarket-management-system)** · A PySide6 desktop application connecting role-specific screens, a linked-list cart, undo operations and SQLite sales reporting. |
-
-## Technical background
-
-![Python, TypeScript, React, FastAPI, SQLite and Git](docs/assets/tools.svg)
-
-| Area | Practical experience |
-| --- | --- |
-| Programming | Python for experiments, services and desktop tools. TypeScript and JavaScript for browser interactions. SQL for relational queries. |
-| AI and machine learning | Classical search, feature engineering, scikit-learn pipelines, cross-validation, classification and regression. |
-| Neural networks | PyTorch feedforward classification, NumPy forward and backward passes, mini-batch training, ReLU, scikit-learn MLPs and loss analysis. |
-| Computer vision | OpenCV and Pillow image processing, YOLO integration, CPU inference and detection evaluation. |
-| NLP and language models | Arabic and English text normalization, sparse TF-IDF, optional sentence embeddings, retrieval and Gemini integration. |
-| Backend | FastAPI endpoints, Pydantic schemas, model loading, validation and client-facing error states. |
-| Frontend | React, TypeScript, Vite, Three.js and React Three Fiber for interactive interfaces. |
-| Data and storage | pandas, NumPy, SQLite, joins, feature transforms and aggregate reporting. |
-| Development tools | Git and GitHub, Jupyter experiments, pytest, Vitest and generated action types. |
+| Machine learning | Feature engineering, pipelines, PCA, cross-validation and error analysis with pandas, NumPy and scikit-learn |
+| Deep learning and vision | PyTorch training, image transforms, CPU inference and OpenCV image processing |
+| NLP and retrieval | Bilingual text normalization, TF-IDF, sentence embeddings, retrieval-augmented generation and Gemini integration |
+| Software engineering | Python APIs, Pydantic schemas, JavaScript and TypeScript clients, React, desktop Qt applications and SQLite |
+| Development and testing | Git, GitHub, Jupyter, pytest and Vitest |
 
 ## Engineering interests
 
-I want to keep building multimodal tools for cultural heritage and education. I’m especially interested in how an interface should respond when an image is unfamiliar, a source is missing or a visitor switches languages. I’d like to evaluate those situations with independent examples and make uncertainty visible at the point where someone uses the answer.
+I want to build multimodal tools for education and cultural heritage. One question I keep returning to is how a system should respond when a photograph is unfamiliar, a source is missing or someone changes languages midway through a conversation.
 
-## Public activity
+## GitHub statistics
 
-![Commit calendar showing 93 commits on 23 dates across eight public default branches through 19 December 2026](docs/assets/history.svg)
+**9 public repositories** as of 19 December 2026, including this profile.
 
-*Snapshot taken before this documentation revision. Each square counts commits by commit date across eight public default branches, including all contributors. GitHub applies its own rules to personal contributions.*
+[Live contribution calendar](https://github.com/ibrahimsherif-eng#js-contribution-activity) · [Public repositories](https://github.com/ibrahimsherif-eng?tab=repositories) · [KEMET commit history](https://github.com/ibrahimsherif-eng/KEMET/commits/main/)
 
-[Live GitHub contribution calendar](https://github.com/ibrahimsherif-eng#js-contribution-activity) · [Public repositories](https://github.com/ibrahimsherif-eng?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/ibrahim-sherif-eng/)
+## Contact
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ibrahim-sherif-eng/)
