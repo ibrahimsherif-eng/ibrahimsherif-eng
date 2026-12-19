@@ -8,7 +8,7 @@ I build tools that let people explore how an algorithm reaches a result. My proj
 
 ## Featured project
 
-### KEMET · AI-powered museum guide
+### [KEMET · AI-powered museum guide](https://github.com/ibrahimsherif-eng/KEMET)
 
 An Arabic and English guide to Egyptian heritage. I’m working on how to connect a visitor’s photo or question to the right collection record without treating a visual match as a verified identity.
 
@@ -16,7 +16,7 @@ An Arabic and English guide to Egyptian heritage. I’m working on how to connec
 - **Language** — TF-IDF retrieval, optional semantic embeddings and Gemini-assisted answers alongside local record lookup.
 - **Interaction** — a FastAPI backend, a React and TypeScript gallery, speech interfaces and a Three.js guide.
 
-The museum data, model weights and avatar remain private.
+[Explore the source and setup guide](https://github.com/ibrahimsherif-eng/KEMET#first-run). The gallery starts empty. Museum data, model weights and the avatar remain private.
 
 ## Selected work
 
