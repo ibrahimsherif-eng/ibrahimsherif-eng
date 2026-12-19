@@ -1,4 +1,4 @@
-# Hi, I'm Ibrahim Sherif👋
+# Hi, I'm Ibrahim Sherif
 
 ### Machine Learning Engineer | AI Engineering Student
 
