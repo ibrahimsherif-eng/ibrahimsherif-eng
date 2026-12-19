@@ -1,34 +1,67 @@
+![Ibrahim Sherif · AI engineering, machine learning, computer vision and language](docs/assets/cover.svg)
+
 # Ibrahim Sherif
 
-**AI engineering student · Python developer**
+I’m an **AI engineering student and developer** building applications that connect machine learning to decisions people can inspect. I work across the stack, from cleaning a dataset and checking a baseline to designing the API and the screen where someone sees the result.
 
-I build tools that let people explore how an algorithm reaches a result. My projects range from watching a search frontier move through a maze to asking a museum guide what evidence supports an answer.
+[Featured work](#featured-work) · [Technical background](#technical-background) · [Public activity](#public-activity) · [LinkedIn](https://www.linkedin.com/in/ibrahim-sherif-eng/)
 
-[LinkedIn](https://www.linkedin.com/in/ibrahim-sherif-eng/) · [Repositories](https://github.com/ibrahimsherif-eng?tab=repositories) · [Contribution activity](https://github.com/ibrahimsherif-eng#js-contribution-activity)
+## About me
 
-## Featured project
+I like problems where the interface can teach you something about the algorithm. In my search visualizer, I can watch two strategies find the same route while exploring different parts of a maze. In KEMET, a visitor can ask a follow-up question in Arabic or English, and the guide has to keep track of which object they mean.
 
-### [KEMET · AI-powered museum guide](https://github.com/ibrahimsherif-eng/KEMET)
+My [machine learning notebooks](https://github.com/ibrahimsherif-eng/ML-Study) are where I work through the mathematics behind those systems. I’ve written gradient descent and backpropagation in NumPy, then compared implementations with scikit-learn. One result that stayed with me was a churn classifier that scored 85.55% accuracy while missing more than half of the customers who left. That’s why I look at the errors behind a score.
 
-An Arabic and English guide to Egyptian heritage. I’m working on how to connect a visitor’s photo or question to the right collection record without treating a visual match as a verified identity.
+## Featured work
 
-- **Computer vision** — image quality checks, CPU-based YOLO inference and reference-image comparison.
-- **Language** — TF-IDF retrieval, optional semantic embeddings and Gemini-assisted answers alongside local record lookup.
-- **Interaction** — a FastAPI backend, a React and TypeScript gallery, speech interfaces and a Three.js guide.
+[![KEMET · Arabic and English AI museum guide](docs/assets/project-9.svg)](https://github.com/ibrahimsherif-eng/KEMET)
 
-[Explore the source and setup guide](https://github.com/ibrahimsherif-eng/KEMET#first-run). The gallery starts empty. Museum data, model weights and the avatar remain private.
+### [KEMET — AI-powered museum guide](https://github.com/ibrahimsherif-eng/KEMET)
 
-## Selected work
+How can a visitor explore an object when they don’t know its name? KEMET brings together three ways into a collection — a photograph, a question and a browsable gallery.
 
-| Project | What to explore |
+| Engineering problem | My approach |
 | --- | --- |
-| [House Price Prediction](https://github.com/ibrahimsherif-eng/house-price-prediction) | Follow a property form through API validation to a scikit-learn pipeline. |
-| [AI Search Racing Visualizer](https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer) | Compare search strategies on the same maze, tree or sliding puzzle in PyQt5. |
-| [San Francisco Crime Classification](https://github.com/ibrahimsherif-eng/san-francisco-crime-classification) | Compare four classifiers with and without PCA and inspect their confusion matrices. |
-| [Supermarket Management System](https://github.com/ibrahimsherif-eng/supermarket-management-system) | Trace a desktop checkout workflow through PySide6 screens and SQLite storage. |
+| A photo may resemble more than one object | Keep YOLO detections separate from visual reference matches and show the evidence behind each candidate. |
+| Follow-up questions often omit the object’s name | Retain the selected record, prioritize exact mentions and rank additional context with TF-IDF or optional embeddings. |
+| An answer needs a traceable basis | Connect bilingual facts to registered sources, with local responses and optional Gemini retrieval-augmented generation. |
+| Speech and graphics need to agree | Use a shared action schema between FastAPI and the React Three Fiber interface. |
 
-## What I’m learning
+[Interface tour](https://github.com/ibrahimsherif-eng/KEMET#interface-tour) · [Detector evaluation](https://github.com/ibrahimsherif-eng/KEMET#detector-evaluation) · [Run the source edition](https://github.com/ibrahimsherif-eng/KEMET#first-run)
 
-In [ML Study](https://github.com/ibrahimsherif-eng/ML-Study) I work through machine learning and deep learning fundamentals with Python, NumPy and Jupyter. I’ve implemented gradient descent and backpropagation to understand the steps behind model training. I also use pandas and scikit-learn for data preparation and model comparison.
+The public checkout starts with an empty gallery. It excludes historical content, photographs, model weights and the avatar.
 
-On the software side, I work with Python, TypeScript, JavaScript and SQL. I use pytest and Vitest to check backend and browser behavior.
+### More projects
+
+| Applied machine learning | Algorithms and desktop software |
+| --- | --- |
+| [![House prices · supervised regression](docs/assets/project-3.svg)](https://github.com/ibrahimsherif-eng/house-price-prediction) **[House Price Prediction](https://github.com/ibrahimsherif-eng/house-price-prediction)** · A React form sends property details to FastAPI. I compared three regressors and carried the preprocessing pipeline into inference so column names and categories stay consistent. | [![Search racing · interactive graph search](docs/assets/project-0.svg)](https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer) **[AI Search Racing](https://github.com/ibrahimsherif-eng/ai-search-algorithm-racing-visualizer)** · A PyQt5 visualizer for comparing search strategies. Python generators expose visits and frontier changes as a maze or tree is explored. |
+| [![Incident analysis · feature comparison](docs/assets/project-7.svg)](https://github.com/ibrahimsherif-eng/san-francisco-crime-classification) **[San Francisco Crime Classification](https://github.com/ibrahimsherif-eng/san-francisco-crime-classification)** · I tested the effect of PCA on four classifiers and examined class imbalance using confusion matrices. | [![Supermarket POS · inventory and checkout](docs/assets/project-8.svg)](https://github.com/ibrahimsherif-eng/supermarket-management-system) **[Supermarket Management](https://github.com/ibrahimsherif-eng/supermarket-management-system)** · A PySide6 desktop application connecting role-specific screens, a linked-list cart, undo operations and SQLite sales reporting. |
+
+## Technical background
+
+![Python, TypeScript, React, FastAPI, SQLite and Git](docs/assets/tools.svg)
+
+| Area | Practical experience |
+| --- | --- |
+| Programming | Python for experiments, services and desktop tools. TypeScript and JavaScript for browser interactions. SQL for relational queries. |
+| AI and machine learning | Classical search, feature engineering, scikit-learn pipelines, cross-validation, classification and regression. |
+| Neural networks | NumPy forward and backward passes, mini-batch training, ReLU, scikit-learn MLPs and loss analysis. |
+| Computer vision | OpenCV and Pillow image processing, YOLO integration, CPU inference and detection evaluation. |
+| NLP and language models | Arabic and English text normalization, sparse TF-IDF, optional sentence embeddings, retrieval and Gemini integration. |
+| Backend | FastAPI endpoints, Pydantic schemas, model loading, validation and client-facing error states. |
+| Frontend | React, TypeScript, Vite, Three.js and React Three Fiber for interactive interfaces. |
+| Data and storage | pandas, NumPy, SQLite, joins, feature transforms and aggregate reporting. |
+| Development tools | Git and GitHub, Jupyter experiments, pytest, Vitest and generated action types. |
+
+## Engineering interests
+
+I want to keep building multimodal tools for cultural heritage and education. I’m especially interested in how an interface should respond when an image is unfamiliar, a source is missing or a visitor switches languages. I’d like to evaluate those situations with independent examples and make uncertainty visible at the point where someone uses the answer.
+
+## Public activity
+
+![Commit calendar showing 93 commits on 23 dates across eight public default branches through 19 December 2026](docs/assets/history.svg)
+
+*Snapshot taken before this documentation revision. Each square counts commits by commit date across eight public default branches, including all contributors. GitHub applies its own rules to personal contributions.*
+
+[Live GitHub contribution calendar](https://github.com/ibrahimsherif-eng#js-contribution-activity) · [Public repositories](https://github.com/ibrahimsherif-eng?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/ibrahim-sherif-eng/)
