@@ -31,6 +31,16 @@ How can a visitor explore an object when they don’t know its name? KEMET bring
 
 The public checkout starts with an empty gallery. It excludes historical content, photographs, model weights and the avatar.
 
+[![Building crack classification · Four neural network architectures](docs/assets/building-cracks.svg)](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN)
+
+### [Building Crack Classification](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN)
+
+In this collaborative academic project, we compared an FFNN, a row-sequence LSTM, a CNN trained from scratch and a pretrained ResNet18. **My contributions were data preprocessing, Incremental PCA, the feedforward network and model evaluation.**
+
+I reduced each 128 × 128 grayscale image from 16,384 pixel values to 64 components and trained a three-hidden-layer PyTorch classifier. In the shared comparison, the FFNN achieved **88.10% accuracy** and detected **71.17% of cracks**. ResNet18 led the team comparison. I documented how many cracks each model missed and why that matters alongside overall accuracy.
+
+[FFNN architecture and training](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN/blob/main/docs/FFNN.md) · [Four-model results](https://github.com/ibrahimsherif-eng/Building-Crack-Classification-ANN#four-model-comparison)
+
 ### More projects
 
 | Applied machine learning | Algorithms and desktop software |
@@ -46,7 +56,7 @@ The public checkout starts with an empty gallery. It excludes historical content
 | --- | --- |
 | Programming | Python for experiments, services and desktop tools. TypeScript and JavaScript for browser interactions. SQL for relational queries. |
 | AI and machine learning | Classical search, feature engineering, scikit-learn pipelines, cross-validation, classification and regression. |
-| Neural networks | NumPy forward and backward passes, mini-batch training, ReLU, scikit-learn MLPs and loss analysis. |
+| Neural networks | PyTorch feedforward classification, NumPy forward and backward passes, mini-batch training, ReLU, scikit-learn MLPs and loss analysis. |
 | Computer vision | OpenCV and Pillow image processing, YOLO integration, CPU inference and detection evaluation. |
 | NLP and language models | Arabic and English text normalization, sparse TF-IDF, optional sentence embeddings, retrieval and Gemini integration. |
 | Backend | FastAPI endpoints, Pydantic schemas, model loading, validation and client-facing error states. |
